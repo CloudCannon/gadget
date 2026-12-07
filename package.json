@@ -35,7 +35,7 @@
 	},
 	"author": "CloudCannon <support@cloudcannon.com>",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"@cloudcannon/configuration-types": "0.0.69",
 		"@types/he": "1.2.3",
 		"@types/node": "26.6.11",
