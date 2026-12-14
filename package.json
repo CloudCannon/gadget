@@ -38,7 +38,7 @@
 		"@biomejs/biome": "2.6.10",
 		"@cloudcannon/configuration-types": "0.0.70",
 		"@types/he": "1.2.3",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"toolproof": "0.20.0",
 		"typescript": "7.0.2"
 	},
